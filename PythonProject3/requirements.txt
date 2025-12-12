@@ -1,0 +1,9 @@
+# requirements.txt
+aiogram==3.15.0
+aiosqlite
+requests
+pandas
+matplotlib
+numpy
+scipy
+python-dotenv
